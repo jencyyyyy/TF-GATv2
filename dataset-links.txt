@@ -1,0 +1,21 @@
+main-15_feature_dataset_main_full : https://www.kaggle.com/datasets/jencyz/jency-ton
+
+no-dups-dos-ddos-normal: https://www.kaggle.com/datasets/jencyz/no-dups-dos-ddos-normal
+
+1m-enhanced features column: https://www.kaggle.com/datasets/jencyz/1m-enhanced-78-column-data
+
+1m-nodes-edges: https://www.kaggle.com/datasets/jencyz/1m-nodes-edges
+
+encoded nodes and edges: https://www.kaggle.com/datasets/profulina/brand-new-encoding
+
+pyg-graphs constructed: https://www.kaggle.com/datasets/rjbala/last-timebased-pyg-graphs
+
+tained model: https://www.kaggle.com/datasets/rjbala/gatv2-final-model/versions/1
+
+adversarial model: https://www.kaggle.com/datasets/rjbala/updated-adversarial-model
+
+normal distribution: https://www.kaggle.com/datasets/profulina/natural-dist
+
+normal distribution encoded: https://www.kaggle.com/datasets/profulina/normal-encoded
+
+
